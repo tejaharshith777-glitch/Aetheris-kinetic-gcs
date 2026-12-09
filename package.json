@@ -1,5 +1,20 @@
 {
   "name": "aetheris-kinetic-gcs",
   "version": "1.0.0",
-  "scripts": { "test": "node test.js" }
+  "description": "Tactical Ground Control Station & Airspace Digital Twin for Autonomous Emergency Response Swarm Logistics",
+  "main": "index.html",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "autonomous-swarm",
+    "emergency-response",
+    "rvo-2",
+    "mavlink",
+    "px4",
+    "digital-twin",
+    "disaster-logistics"
+  ],
+  "author": "Teja Harshith",
+  "license": "MIT"
 }
